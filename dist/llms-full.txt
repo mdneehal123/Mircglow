@@ -1359,7 +1359,7 @@ A: No. A moisturiser helps skin look softer, smoother and more even, but it does
 
 ## Skincare Blog: Night Cream, Glutathione and Glass Skin Guides
 URL: https://mircglow.com/blog/
-Short answer: The Mirc Glow journal has 250 free skincare guides for Indian skin and weather, on night creams, avocado cream, glutathione, kojic acid, dark spots and glass skin routines, plus Hindi guides. Each guide opens with a short answer and is written by founder Mohammed Nihal.
+Short answer: The Mirc Glow journal has 252 free skincare guides for Indian skin and weather, on night creams, avocado cream, glutathione, kojic acid, dark spots and glass skin routines, plus Hindi guides. Each guide opens with a short answer and is written by founder Mohammed Nihal.
 
 ## Bridal Skincare Routine: 30-Day Plan | Mirc Glow
 URL: https://mircglow.com/bridal-skincare-routine-30-days/
@@ -5265,6 +5265,24 @@ A: Stick to your usual routine, wear sunscreen for daytime visits, blot instead 
 Q: Can I use night cream in Kolkata's humidity?
 A: Yes, in a thin layer on clean skin. Oily skin can use half a pea-sized amount and keep the nose and forehead light.
 
+## Skin Care for Kota Weather: Summer, Winter, Hostel | Mirc Glow
+URL: https://mircglow.com/skin-care-for-kota-weather/
+Short answer: Kota is very hot and dry from March to June, briefly humid in the monsoon and cold at night from December to February. Use a gentle face wash and sunscreen all year, reapply sunscreen outdoors in summer, moisturise in AC rooms, and switch to a richer night cream in winter.
+- Kota lies on the Chambal river in Rajasthan's Hadoti region
+- Summers are among the hottest in Rajasthan
+- Winter nights are cold and the air is dry
+- Many coaching students live in hostels and PGs
+Q: What is the best skin care routine for Kota weather?
+A: A gentle face wash, moisturiser and SPF 30+ sunscreen every morning, and a cleanse plus night cream at bedtime, with lighter layers in summer and richer ones in winter.
+Q: How do I protect my skin in Kota summer?
+A: Wear sunscreen and reapply at lunch, cover your face and neck outdoors, rinse with cool water indoors and use a light moisturiser.
+Q: Why does my skin get dry in a Kota hostel?
+A: AC, winter air and hard water can all dry skin. Use a mild face wash and moisturise straight after washing.
+Q: Do coaching students need a lot of skincare products?
+A: No. A face wash, moisturiser, sunscreen and lip balm cover most needs; add a night cream only if skin feels dry.
+Q: Which Mirc Glow cream suits Kota weather?
+A: Avocado Glow Cream 15 g for hot months and Avocado Night Cream for winter nights; compare all on the night creams page.
+
 ## Skin Care for Kozhikode Weather by Season | Mirc Glow
 URL: https://mircglow.com/skin-care-for-kozhikode-weather/
 Short answer: Kozhikode is humid almost all year, with a heavy monsoon from June to September, more rain in October and November, and only slightly cooler, drier weeks from December to February. Use a gentle face wash, a thin gel moisturiser and broad-spectrum sunscreen daily, and a small amount of light night cream.
@@ -5638,6 +5656,24 @@ Q: Why are my cheeks red and dry in Shillong winter?
 A: Cold wind, dry air, heaters and hot baths weaken the skin's outer layer. Use a gentle cleanser, moisturise on damp skin, cover up in wind and avoid scrubs.
 Q: Which Mirc Glow cream suits Shillong weather?
 A: Avocado Glow Cream 15 g (₹399) suits the rainy months; for winter nights, compare the creams on the night creams page. Patch test first.
+
+## Skin Care for Siliguri Weather by Season | Mirc Glow
+URL: https://mircglow.com/skin-care-for-siliguri-weather/
+Short answer: Siliguri is hot and humid from March to May, very wet from June to September and cool and foggy in December and January. Use a gentle face wash and sunscreen all year, keep layers very light in the humid months, keep skin folds dry in the monsoon and use a richer night cream in winter.
+- Siliguri lies at the foot of the Himalayas in north Bengal
+- The monsoon here is long and very rainy
+- Winter mornings are cool and often foggy
+- It is the gateway to Darjeeling, Sikkim and the Dooars
+Q: What is the best skin care routine for Siliguri weather?
+A: A gentle face wash, light moisturiser and SPF 30+ sunscreen every morning, and a cleanse plus night cream at bedtime, using lighter layers in the monsoon and richer ones in winter.
+Q: How do I stop breakouts in the Siliguri monsoon?
+A: Use fewer products, wash twice a day, keep skin and clothes dry and change damp pillow covers often. See a dermatologist for painful acne.
+Q: Do I need sunscreen on rainy or foggy days in Siliguri?
+A: Yes. UV passes through clouds and fog, so wear it every morning.
+Q: Why is my skin dry in Siliguri winter?
+A: Cool, dry air, heaters and hot baths take moisture from skin. Use lukewarm water and moisturise straight after bathing.
+Q: Which Mirc Glow cream suits Siliguri weather?
+A: Avocado Glow Cream 15 g for humid months and Avocado Night Cream for winter nights; compare all on the night creams page.
 
 ## Skin Care for Srinagar Weather by Season | Mirc Glow
 URL: https://mircglow.com/skin-care-for-srinagar-weather/
@@ -6402,7 +6438,7 @@ Short answer: Mirc Glow has 9 guides on skincare ingredients, written in plain E
 
 ## Skincare Routines - Skincare Guides | Mirc Glow
 URL: https://mircglow.com/category/skincare-routines/
-Short answer: Mirc Glow has 106 guides on skincare routines, written in plain English by founder Mohammed Nihal and reviewed for Indian skin and weather. Start with: Skin Care for Prayagraj Weather: A Routine for Loo Summers, Monsoon and Foggy Winters; Skin Care for Vellore Weather: A Routine for Fierce Summers and the Northeast Monsoon; Skin Care for Jamshedpur Weather: A Routine for Hot Summers, Heavy Monsoon and Dry Winters.
+Short answer: Mirc Glow has 108 guides on skincare routines, written in plain English by founder Mohammed Nihal and reviewed for Indian skin and weather. Start with: Skin Care for Kota Weather: A Routine for Hot Summers, Hostel Life and Cold Winters; Skin Care for Siliguri Weather: A Routine for Humid Summers, Heavy Monsoon and Foggy Winters; Skin Care for Prayagraj Weather: A Routine for Loo Summers, Monsoon and Foggy Winters.
 
 ## Combos and Kits - Mirc Glow
 URL: https://mircglow.com/product-category/combos/
