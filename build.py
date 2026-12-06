@@ -82,7 +82,7 @@ PRODUCTS = [
       ing=["Glutathione","Vitamin C","Kojic acid","Aloe vera","Vitamin B3 (niacinamide)"], lasts="About 4 to 6 weeks at a pea-sized amount each night",
       skin="Normal, dry and combination skin; thin layers for oily skin", use="Evening, after cleansing",
       rt="Glutathione Cream with Vitamin C & Kojic Acid | Mirc Glow",
-      rd="Buy Mirc Glow Glutathione Cream 30g online in India: glutathione, vitamin C, kojic acid, aloe vera and vitamin B3. Free shipping and Cash on Delivery.",
+      rd="Glutathione cream 30g with vitamin C, kojic acid, aloe vera and vitamin B3, ₹1,499. How to use it at night, what to expect, who it suits. Free shipping, COD.",
       lead="For skin that looks dull and tired. Glutathione, vitamin C and kojic acid work together overnight for a brighter, more radiant-looking finish, with aloe vera and vitamin B3 for comfort.",
       pts=["A radiant-looking glow for dull, tired skin", "Three glow-focused ingredients in one night cream", "Use at night, with sunscreen every morning"]),
  dict(id=23, slug="avocado-night-cream", name="Avocado Night Cream", size="30 g", grams=30,
@@ -94,7 +94,7 @@ PRODUCTS = [
       ing=["Avocado","Aloe vera","Vitamin B3 (niacinamide)","Kojic acid"], lasts="About 4 to 6 weeks at a pea-sized amount each night",
       skin="Dry and normal skin", use="Evening, as the last step",
       rt="Avocado Night Cream with Kojic Acid 30g | Mirc Glow",
-      rd="Buy Avocado Night Cream 30g online in India: a rich night cream with avocado, aloe vera, vitamin B3 and kojic acid for dry skin. Free shipping and COD.",
+      rd="Avocado night cream 30g for ₹649 with avocado, aloe vera, vitamin B3 and kojic acid for dry skin. How to use it, what to expect, who it suits. Free delivery.",
       lead="Our richest cream for dry, tight-feeling skin. Avocado and aloe vera cushion skin overnight, while vitamin B3 and kojic acid help it look more even. The biggest jar and the best value per gram.",
       pts=["Dry, tight skin feels soft and comfortable by morning", "Best value: 30 g for ₹649", "A pea-sized amount a night; a jar lasts 4 to 6 weeks"]),
  dict(id=22, slug="avocado-face-cream", name="Avocado Glow Cream", size="10 g", grams=10,
@@ -847,12 +847,14 @@ def build_home():
      ("Which cream should I choose?", "Dry skin: the Avocado Night Cream. Most skin types: the Avocado Korean Night Cream. Dull skin: the Glutathione Cream. A complete glass-skin step: the Glass Glow Cream. Want the simplest formula: Avocado Glow Cream 15g. Not sure? The skin quiz takes under a minute."),
      ("Will it change my skin colour?", "No. Our creams are cosmetics for softer, smoother, brighter-looking skin. They do not change your natural skin tone, and we will never claim they do."),
      ("Can I return a cream?", "Yes. Unopened, sealed jars can be returned within 7 days of delivery. Damaged, wrong or expired items are replaced or refunded."),
+     ("What is an avocado night cream?", "A moisturiser made for the evening that uses avocado for a rich, comforting feel. Ours add aloe vera, and most also add vitamin B3 and kojic acid to help skin look more even with regular use and sunscreen every morning."),
+     ("Are Mirc Glow creams Korean?", "They are Korean-inspired: light layers, simple routines and a dewy, glass-skin-style finish. Mirc Glow is an Indian brand from Bhatkal, Karnataka, and the creams are made for Indian weather."),
     ]
     faq_html = "".join(f'<details{" open" if i==0 else ""}><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for i,(q,a) in enumerate(faqs))
     faq_html = faq_html.replace("The skin quiz", '<a href="/skin-quiz/">The skin quiz</a>')
     itemlist = {"@type":"ItemList","name":"Mirc Glow creams","itemListElement":[{"@type":"ListItem","position":i+1,"url":SITE+f"/product/{p['slug']}/","name":p["name"]} for i,p in enumerate(PRODUCTS)]}
-    body = head("Mirc Glow | Avocado Night Creams & Korean-Inspired Skincare",
-        "Shop Mirc Glow avocado night creams, glutathione and Glass Glow creams in India. Avocado, kojic acid and niacinamide care. Free shipping and Cash on Delivery.",
+    body = head("Avocado Night Cream & Korean-Inspired Skincare | Mirc Glow",
+        "Avocado night cream, glutathione cream and Glass Glow cream from Mirc Glow, a Korean-inspired brand from Karnataka. Free shipping in India, Cash on Delivery.",
         url, extra=f'<link rel="preload" as="image" href="/wp-content/uploads/2026/10/mirc-glow-glass-glow-cream-glutathione-30g.mg.webp" type="image/webp" fetchpriority="high"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap">' + ld(ORG, WEBSITE, itemlist, faq_ld(faqs)))
     body += header("/")
 
