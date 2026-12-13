@@ -58,7 +58,7 @@ PRODUCTS = [
       ing=["Avocado","Aloe vera","Vitamin B3 (niacinamide)","Kojic acid"], lasts="About 4 to 6 weeks at a pea-sized amount each night",
       skin="Most skin types, including combination", use="Evening, as the last step",
       rt="Avocado Korean Night Cream 25g with Kojic Acid | Mirc Glow",
-      rd="Avocado Korean night cream 25g, ₹649: avocado, aloe vera, vitamin B3 and kojic acid for soft, even-looking skin. How to use it, who it suits, COD.",
+      rd="Avocado Korean night cream, 25 g for ₹649: avocado, aloe vera, vitamin B3 and kojic acid. How to use it, under the eyes, who it suits. Free shipping, COD.",
       lead="Wake up to skin that feels soft, smooth and hydrated. Our Korean-inspired avocado night cream pairs avocado with aloe vera, vitamin B3 and kojic acid for a more even-looking, glass-skin finish.",
       pts=["Skin feels hydrated and smooth by morning", "Vitamin B3 and kojic acid for a more even-looking tone", "A pea-sized amount a night; a jar lasts 4 to 6 weeks"]),
  dict(id=302, slug="glass-glow-cream", name="Glass Glow Cream", size="30 g", grams=30,
@@ -69,8 +69,8 @@ PRODUCTS = [
       bg="linear-gradient(160deg,#FBFCF7,#E3ECD8)", cats=["night-creams"], full=True,
       ing=["Glutathione","Niacinamide","Hyaluronic acid","Centella asiatica","Alpha arbutin"], lasts="About 6 to 8 weeks at a pea-sized amount each night",
       skin="Most skin types, including oily and combination", use="Evening as the last step; mornings only with sunscreen",
-      rt="Glass Glow Cream: Glutathione + Niacinamide 30g | Mirc Glow",
-      rd="Glass Glow Cream 30g, ₹2,499: glutathione, niacinamide, hyaluronic acid, centella and alpha arbutin in one night cream. Who it suits and how to use it.",
+      rt="Glutathione Niacinamide Cream: Glass Glow 30g | Mirc Glow",
+      rd="Glutathione and niacinamide cream, 30 g for ₹2,499, with hyaluronic acid, centella and alpha arbutin. How to use it, who it suits, what to expect. COD.",
       lead="One cream for the whole glass-skin look: glutathione and alpha arbutin for a brighter, more even-looking tone, hyaluronic acid for plump hydration, niacinamide for smoother-looking pores and centella for a calm feel.",
       pts=["Brighter, more even-looking skin with daily sunscreen", "Plump, dewy hydration from hyaluronic acid", "Five actives in one step instead of several serums"]),
  dict(id=24, slug="glutathione-cream", name="Glutathione Cream", size="30 g", grams=30,
@@ -130,7 +130,7 @@ PRODUCTS = [
       ing=["Avocado","Aloe vera","Vitamin B3 (niacinamide)","Kojic acid"], lasts="Day cream about 2 to 3 weeks; night cream about 4 to 6 weeks",
       skin="Dry, normal and combination skin", use="Day cream in the morning, night cream in the evening",
       rt="Day and Night Cream Combo: Avocado 10g + 30g | Mirc Glow",
-      rd="Day and night cream combo for ₹849: Avocado Glow 10g for mornings under sunscreen and Avocado Night Cream 30g for nights. How to use both, free shipping.",
+      rd="Day and night cream combo, ₹849: Avocado Glow 10g for mornings under sunscreen and Avocado Night Cream 30g for nights. Winter tips, how to use, free shipping.",
       lead="Two avocado creams: the light Avocado Glow Nourishing Skin Cream for the morning and the rich Avocado Night Cream with Kojic Acid for the evening.",
       pts=["Avocado Glow Nourishing Skin Cream, 10 g (day)","Avocado Night Cream with Kojic Acid, 30 g (night)","Save ₹149 vs buying the two jars separately"],
       parts=["avocado-face-cream","avocado-night-cream"]),
@@ -180,7 +180,7 @@ SETS = [p for p in PRODUCTS if "parts" in p]
 CATS = {
  "night-creams": dict(name="Night Creams", h1="Night cream for face", ko="나이트 크림 · NIGHT CREAMS", parent=None,
      rt="Night Cream for Face: Buy Online in India | Mirc Glow",
-     rd="Buy night cream online in India from ₹349: avocado, glutathione and Glass Glow night creams. Choose by skin type and age. Free shipping and Cash on Delivery.",
+     rd="Buy night cream for face online in India from ₹349: avocado, glutathione and Glass Glow creams by skin type. Free shipping, Cash on Delivery, sealed jars.",
      intro="Korean-inspired creams for the last step of your evening routine. Most contain aloe vera, vitamin B3 and kojic acid, and each has its own job."),
  "avocado-night-creams": dict(name="Avocado Night Creams", h1="Avocado night cream", ko="아보카도 · AVOCADO CARE", parent="night-creams",
      rt="Avocado Night Cream: Buy Online in India from ₹349 | Mirc Glow",
@@ -1014,11 +1014,18 @@ NG_HTML = """<section class="w ng" style="padding-bottom:clamp(48px,7vw,90px)">
 <p><strong>Teens:</strong> a gentle moisturiser is usually enough; skip strong actives unless a doctor advises (<a href="/night-cream-for-teenagers/">night cream for teenagers</a>). <strong>20s:</strong> a light night cream and daily sunscreen (<a href="/night-cream-in-your-20s/">night cream in your 20s</a>). <strong>30s and older:</strong> a richer cream every night, with ingredients such as niacinamide for a smoother, more even look.</p>
 <h2>How to use a night cream</h2>
 <ol><li>Wash your face and pat dry.</li><li>Apply serum first if you use one.</li><li>Take a pea-sized amount and spread it gently upwards over face and neck.</li><li>Use it as the last step, 20 to 30 minutes before sleep.</li><li>Wear sunscreen every morning, especially with kojic acid, glutathione or alpha arbutin.</li></ol>
+<h2>Buying night cream online: 6 checks</h2>
+<ol><li><strong>A full ingredient list</strong> on the product page and the box. Skip creams that only say "herbal" or "secret formula".</li><li><strong>No fairness or overnight promises.</strong> Words like whitening, fairness or "results in 7 days" are a warning sign, not a feature.</li><li><strong>A sealed jar</strong> with a batch number and a use-before date. Check the open-jar symbol (such as 6M or 12M) too.</li><li><strong>The right size for you.</strong> At a pea-sized amount each night, 10 g lasts about 2 to 3 weeks and 30 g about 6 to 8 weeks.</li><li><strong>Clear delivery and returns.</strong> We ship free across India in about 3 to 7 days, with Cash on Delivery and 7-day returns on sealed jars.</li><li><strong>Patch test when it arrives,</strong> on the side of the neck for 24 hours, before using it on the whole face.</li></ol>
+<h2>Night cream for daily use, through the year</h2>
+<p>A good night cream is made for every night. In winter, dry air and heaters call for a richer cream such as the Avocado Night Cream; in summer and the monsoon, a thin layer of a lighter texture is enough; in AC rooms, keep moisturising even when it is hot outside. Read <a href="/night-cream-in-ac-room/">night cream in an AC room</a> and <a href="/night-cream-for-dry-skin-in-winter/">night cream for dry skin in winter</a>.</p>
 <h2>Night cream questions</h2>
 <h3>Which night cream is best for my face?</h3><p>The one that suits your skin type: rich creams for dry skin, lighter textures for oily skin, and glow-focused ingredients for dull or uneven-looking skin. Use the table above, or take the <a href="/skin-quiz/">skin quiz</a>.</p>
 <h3>Is night cream necessary?</h3><p>Not for everyone. It helps most if your skin feels dry or tight in the morning, or if you want ingredients that work while you sleep. Read <a href="/is-night-cream-necessary/">is night cream necessary</a>.</p>
 <h3>Can I use night cream every day?</h3><p>Yes. Most night creams are made for nightly use. Patch test first and use a pea-sized amount.</p>
 <h3>Does night cream change skin colour?</h3><p>No. A night cream can help skin look smoother, fresher and more even, but it does not change your natural skin tone.</p>
+<h3>Can I buy night cream online with Cash on Delivery?</h3><p>Yes. Every Mirc Glow night cream can be ordered with Cash on Delivery or an online payment link, with free shipping across India.</p>
+<h3>Which night cream is good for daily use?</h3><p>One that suits your skin type and that you can use every night without stinging. Start with a pea-sized amount, patch test first, and wear sunscreen in the morning if it has kojic acid, glutathione or alpha arbutin.</p>
+<h3>How long does delivery take?</h3><p>Usually 3 to 7 days across India. We share the tracking number when your order ships.</p>
 <h3>What is the price of Mirc Glow night cream?</h3><p>From ₹349 for the 10 g Avocado Glow cream to ₹2,499 for the 30 g Glass Glow Cream, with free shipping and Cash on Delivery across India. Salons can also buy <a href="/bulk-night-cream/">night cream in kg</a>.</p>
 </div>
 <div class="ng-guides"><h2 class="az-h">Night cream guides</h2><div class="ng-cols">{cols}</div></div>

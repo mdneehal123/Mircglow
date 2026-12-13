@@ -72,3 +72,5 @@
 - 2026-12-01 /skincare-gift-sets/: H1 was "Diwali skincare gift sets", now "Skincare gift sets for Christmas, New Year and every occasion" (monthly freshness; Diwali is over). SEO title in build.py unchanged.
 - 2026-12-06 /: was "Mirc Glow | Avocado Night Creams & Korean-Inspired Skincare" (weekly booster; target: avocado night cream; now keyword-first "Avocado Night Cream & Korean-Inspired Skincare | Mirc Glow", 58 chars)
 - 2026-12-06 /product/glutathione-cream/, /product/avocado-night-cream/, /night-cream-under-500/, /best-face-cream-for-glowing-skin/: titles unchanged (already keyword-first and ≤60 chars); weekly booster changed descriptions only, plus new sections and FAQs
+- 2026-12-13 /product/glass-glow-cream/: was "Glass Glow Cream: Glutathione + Niacinamide 30g | Mirc Glow" (weekly booster; target: glutathione niacinamide cream; keyword now first, 57 chars)
+- 2026-12-13 /product/avocado-korean-night-cream/, /product/day-and-night-cream-combo/, /product-category/night-creams/, /best-avocado-cream-in-india/: titles unchanged (already keyword-first and ≤60 chars); weekly booster changed descriptions only, plus new sections and FAQs
